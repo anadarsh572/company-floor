@@ -1,0 +1,9 @@
+{
+  "_readme": "PIN هنا placeholder للتجربة فقط. غيّره لرمزك قبل التركيب، ومتحفظش رمز حقيقي في git.",
+  "title": "الشركة",
+  "pin": "0000",
+  "pinIsPlaceholder": true,
+  "feedUrl": "",
+  "dataFile": "agents.json",
+  "columns": { "phone": 2, "wide": 6 }
+}
